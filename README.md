@@ -61,3 +61,7 @@ flowchart LR
 2. Open the project in VS Code with PlatformIO and run **Upload** (`pio run -t upload`).
 
 Made by Emirhan Şimşek.
+
+## License
+
+[MIT](LICENSE)
